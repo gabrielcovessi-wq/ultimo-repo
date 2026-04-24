@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Pan | A Terra do Nunca</title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://unsplash.com') no-repeat center center/cover;
+            height: 400px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        /* Navegação */
+        nav {
+            background: #2e7d32;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+        }
+
+        /* Conteúdo Principal */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        h2 {
+            color: #2e7d32;
+            border-left: 5px solid #2e7d32;
+            padding-left: 10px;
+        }
+
+        .personagens {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.5rem; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Peter Pan</h1>
+        <p>"Segunda estrela à direita e direto até o amanhecer."</p>
+    </header>
+
+    <nav>
+        <a href="#historia">História</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#terra-do-nunca">A Terra do Nunca</a>
+    </nav>
+
+    <div class="container">
+        <section id="historia">
+            <h2>A História</h2>
+            <p>Criado por J.M. Barrie, Peter Pan é um menino que se recusa a crescer. Ele vive aventuras intermináveis na ilha mágica da <strong>Terra do Nunca</strong>, liderando os Meninos Perdidos e enfrentando o temível Capitão Gancho.</p>
+            <p>A história começa quando Peter visita o mundo real e conhece Wendy Darling e seus irmãos, levando-os em uma jornada inesquecível movida por pó de pirlimpimpim e pensamentos felizes.</p>
+        </section>
+
+        <section id="personagens">
+            <h2>Personagens Principais</h2>
+            <div class="personagens">
+                <div class="card">
+                    <h3>Peter Pan</h3>
+                    <p>O mestre da diversão e o menino que nunca cresce.</p>
+                </div>
+                <div class="card">
+                    <h3>Sininho</h3>
+                    <p>A fada fiel (e um pouco ciumenta) que concede o poder de voar.</p>
+                </div>
+                <div class="card">
+                    <h3>Capitão Gancho</h3>
+                    <p>O vilão pirata que busca vingança contra Peter Pan.</p>
+                </div>
+                <div class="card">
+                    <h3>Wendy</h3>
+                    <p>A menina que conta histórias e se torna a "mãe" dos Meninos Perdidos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="terra-do-nunca">
+            <h2>A Terra do Nunca</h2>
+            <p>Um lugar onde o tempo não passa da mesma forma. É habitada por sereias, piratas, fadas e criaturas místicas. Para chegar lá, basta voar em direção à estrela mais brilhante do céu.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Site feito em homenagem à obra de J.M. Barrie</p>
+    </footer>
+
+</body>
+</html>
